@@ -1,0 +1,376 @@
+body {
+  background-color: grey;
+}
+
+.dashboard-container {
+  width: 15%;
+  height: 85vh;
+  padding: 10px;
+  margin-top: 3%;
+  margin-left: 7%;
+  background-color: lightgray;
+  box-shadow: 0 2px 5px grey;
+  border-radius: 1rem;
+}
+
+.title {
+  color: #021937;
+  font-size: small;
+  font-weight: bolder;
+  margin-left: 30%;
+  margin-top: -18%;
+}
+
+.second-logo {
+  margin-top: 25%;
+}
+
+.third-logo {
+  margin-top: 8%;
+}
+
+.fourth-logo {
+  margin-top: 8%;
+}
+
+.fifth-logo {
+  margin-top: 8%;
+}
+
+.sixth-logo {
+  margin-top: 75%;
+}
+
+.seventh-logo {
+  margin-top: 13%;
+}
+
+.contents {
+  color: #021937;
+  font-size: small;
+  font-weight: bolder;
+  margin-left: 30%;
+  margin-top: -18%;
+}
+
+.main-container {
+  width: 30%;
+  height: 84.7vh;
+  padding: 10px;
+  margin-top: -41.8%;
+  margin-left: 22.5%;
+  background-color: lightgray;
+  box-shadow: 0 2px 5px grey;
+}
+
+h3 {
+  color: #021937;
+  margin-top: 3%;
+  margin-left: 3%;
+}
+
+.sub-head {
+  margin-top: -4%;
+}
+
+.eight-logo {
+  float: right;
+  margin-top: -19%;
+}
+
+.bal {
+  font-weight: bolder;
+  color: grey;
+  margin-left: 3%;
+}
+
+h2 {
+  color: #021937;
+  margin-left: 3%;
+  margin-top: -5%;
+}
+
+.send {
+  font-weight: bolder;
+  color: grey;
+  text-align: right;
+  margin-right: 30%;
+  margin-top: -10%;
+}
+
+.rec {
+  font-weight: bolder;
+  color: grey;
+  text-align: right;
+  margin-right: 10%;
+  margin-top: -8.5%;
+}
+
+.apc {
+  font-weight: bolder;
+  color: #021937;
+  margin-top: 7.5%;
+  margin-left: 3%;
+}
+
+.atm {
+  margin-top: 3%;
+  margin-left: 1%;
+}
+
+.card-details {
+  font-weight: bolder;
+  color: grey;
+  margin-left: 3%;
+  margin-top: -1%;
+}
+
+.first-bal {
+  font-size: large;
+  font-weight: bolder;
+  color: #021937;
+  margin-left: 3%;
+  margin-top: -4%;
+}
+
+.stv {
+  font-size: large;
+  font-weight: bolder;
+  color: #021937;
+  margin-left: 3%;
+}
+
+.vault-box {
+  width: 90%;
+  height: 15vh;
+  padding: 10px;
+  margin-top: 3%;
+  margin-left: 3%;
+  background-color: lightgray;
+  border-radius: 1rem;
+  box-shadow: 0 2px 5px grey;
+}
+
+.vault-bal {
+  font-size: larger;
+  font-weight: bolder;
+  color: #021937;
+  margin-left: 2%;
+  margin-top: 18%;
+}
+
+.stack-v {
+  font-size: larger;
+  font-weight: bolder;
+  color: grey;
+  margin-left: 2%;
+  margin-top: -20%;
+}
+
+.right-sidebar {
+  width: 37%;
+  height: 84.7vh;
+  padding: 10px;
+  margin-top: -41.8%;
+  margin-left: 54%;
+  background-color: white;
+  border-radius: 0 1rem 1rem 0;
+  box-shadow: 0 2px 5px grey;
+}
+
+.lt {
+  font-size: larger;
+  font-weight: bolder;
+  color: #021937;
+  margin-top: 2%;
+  margin-left: 2%;
+}
+
+.ninth-logo {
+  float: right;
+  margin-top: -17%;
+}
+
+.tenth-logo {
+  float: right;
+  margin-right: 8%;
+  margin-top: -17%;
+}
+
+.first-time {
+  font-weight: bolder;
+  color: grey;
+  margin-left: 2%;
+}
+
+.logo-i {
+  margin-left: -2%;
+}
+
+.pay {
+  font-weight: bolder;
+  color: #021937;
+  margin-left: 7%;
+  margin-top: -7.5%;
+}
+
+.first-price {
+  text-align: right;
+  font-size: larger;
+  font-weight: bolder;
+  color: brown;
+  margin-right: 3%;
+  margin-top: -8%;
+}
+
+.logo-ii {
+  margin-left: -2%;
+}
+
+.rec-two {
+  font-weight: bolder;
+  color: #021937;
+  margin-left: 7%;
+  margin-top: -7.5%;
+}
+
+.second-price {
+  text-align: right;
+  font-size: larger;
+  font-weight: bolder;
+  color: #021937;
+  margin-right: 3%;
+  margin-top: -8%;
+}
+
+.logo-iii {
+  margin-left: -2%;
+}
+
+.mono-tran {
+  font-weight: bolder;
+  color: #021937;
+  margin-left: 7%;
+  margin-top: -7.5%;
+}
+
+.third-price {
+  text-align: right;
+  font-size: larger;
+  font-weight: bolder;
+  color: brown;
+  margin-right: 3%;
+  margin-top: -8%;
+}
+
+.second-time {
+  font-weight: bolder;
+  color: grey;
+  margin-left: 2%;
+}
+
+.rec-ref {
+  font-weight: bolder;
+  color: #021937;
+  margin-left: 7%;
+  margin-top: -7.5%;
+}
+
+.fourth-price {
+  text-align: right;
+  font-size: larger;
+  font-weight: bolder;
+  color: #021937;
+  margin-right: 3%;
+  margin-top: -8%;
+}
+
+.pay-details {
+  margin-top: 5%;
+}
+
+.menu-btn {
+  float: right;
+  margin-top: -11%;
+}
+
+.from {
+  font-weight: bolder;
+  color: grey;
+  margin-left: 3%;
+}
+
+.bank-id {
+  font-weight: bolder;
+  color: #021937;
+  margin-left: 3%;
+  margin-top: -2%;
+}
+
+.ref-amo {
+  text-align: right;
+  font-size: larger;
+  font-weight: bolder;
+  color: #021937;
+  margin-right: 3%;
+  margin-top: -8%;
+}
+
+.time {
+  font-weight: bolder;
+  color: grey;
+  margin-left: 3%;
+}
+
+.ref-time {
+  text-align: right;
+  font-size: larger;
+  font-weight: bolder;
+  color: grey;
+  margin-right: 3%;
+  margin-top: -8%;
+}
+
+.rec-btn {
+  float: right;
+  margin-top: 5%;
+  margin-right: 3%;
+}
+
+.adr {
+  color: grey;
+  width: 25vh;
+  padding: 10px;
+  border-radius: 1rem;
+  background-color: whitesmoke;
+  border: none;
+}
+
+.iv-btn {
+  float: right;
+  margin-right: 3%;
+  margin-top: 5%;
+}
+
+.inv {
+  color: grey;
+  width: 15vh;
+  padding: 10px;
+  border-radius: 1rem;
+  background-color: whitesmoke;
+  border: none;
+}
+
+.mgr-btn {
+  margin-left: 3%;
+  margin-top: 8%;
+}
+
+.mgr {
+  color: grey;
+  width: 15vh;
+  padding: 10px;
+  border-radius: 1rem;
+  background-color: whitesmoke;
+  border: none;
+}
